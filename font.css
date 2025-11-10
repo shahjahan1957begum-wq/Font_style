@@ -1,0 +1,19 @@
+h1{
+ text-align: center;
+ color: rgba(29, 29, 219, 0.418);
+ font-family: fantasy;
+ text-decoration: underline;
+ text-transform: capitalize;
+
+}
+.first-para{
+  font-style: italic;
+  font-family: cursive;
+  font-weight: 300;
+}
+.second-para,.forth-para{
+    font-family: georgia;
+}
+.third-para{
+    text-shadow: 2px 4px 2px grey;
+}
